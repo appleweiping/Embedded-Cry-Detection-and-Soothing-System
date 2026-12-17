@@ -1,6 +1,6 @@
 # Embedded Cry Detection and Soothing System
 
-A rocking-cradle controller for a crying infant, built as a TU/e team project on four PYNQ-Z2 boards:
+A rocking-cradle controller for a crying infant, built as an undergraduate embedded-systems team project across four PYNQ-Z2 boards:
 one board listens for crying, one measures the baby's heart rate with a photodiode, one drives the
 rocking motor, and one decides how hard and how fast to rock.
 
@@ -162,7 +162,7 @@ every push.
 
 ## Team
 
-This was a TU/e group project, with the work split across the four modules. The git history here
+This was a university group project, with the work split across the four modules. The git history here
 only shows my upload of the finished code, not who wrote which part, so I don't claim any single
 module as mine.
 
